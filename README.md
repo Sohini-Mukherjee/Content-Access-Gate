@@ -37,15 +37,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to interact with the dApp.
 
----
 
-Made by BIBEK DAS
-
-
-
- 
-
----
 ### Smart Contract Details
 Deployed Contract Address: CBD3EJGUDXXLXE5FVD3ZI5PEFRZCN6UD5USWLUJLZUJKL25C2E4KD57Q
 Transaction hash of a contract call: 5f06c1db39d9829fbf57bbdb6b37ea9e9f677f344be64592528d92ac6499f711
